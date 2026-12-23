@@ -3409,7 +3409,7 @@ tr.addEventListener('scroll',near,{passive:true});
 var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){near();o.disconnect()}},{rootMargin:'600px 0px'});o.observe(tr)})})();
 
 /* Join our team: vacancies come from the HuSA Vacancies Google Sheet once it is published */
-(function(){var CSV='https://docs.google.com/spreadsheets/d/e/2PACX-1vTD0bzZXImBdq8AJqHBzs_IWmliIlCPsfUn909dpM3FsqOqGSxZ6JANWFuzfVpI04KacwMR_cAYtP5F/pub?output=csv',APPLY='';var box=document.getElementById('vacList');
+(function(){var CSV='https://docs.google.com/spreadsheets/d/e/2PACX-1vTD0bzZXImBdq8AJqHBzs_IWmliIlCPsfUn909dpM3FsqOqGSxZ6JANWFuzfVpI04KacwMR_cAYtP5F/pub?output=csv',APPLY='https://tally.so/r/0VPZ6Q';var box=document.getElementById('vacList');
 function href(role){return APPLY?APPLY+(APPLY.indexOf('?')<0?'?':'&')+'role='+encodeURIComponent(role):'mailto:husafoundation4st@gmail.com?subject='+encodeURIComponent('Application: '+role)}
 function wire(){[].forEach.call(document.querySelectorAll('.vac-apply'),function(a){a.href=href(a.getAttribute('data-role'));if(APPLY){a.target='_blank';a.rel='noopener'}})}
 wire();if(!box||!CSV||!window.fetch)return;
